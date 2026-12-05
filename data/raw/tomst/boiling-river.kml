@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="1">
+        <Folder id="2">
+            <Style id="5">
+                <IconStyle id="6">
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="7">
+                        <href>circle-24</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="10">
+                <IconStyle id="11">
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="12">
+                        <href>circle-24</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="15">
+                <IconStyle id="16">
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="17">
+                        <href>circle-24</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="20">
+                <IconStyle id="21">
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="22">
+                        <href>circle-24</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="25">
+                <IconStyle id="26">
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="27">
+                        <href>circle-24</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="30">
+                <IconStyle id="31">
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="32">
+                        <href>circle-24</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="35">
+                <IconStyle id="36">
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="37">
+                        <href>circle-24</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="40">
+                <IconStyle id="41">
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="42">
+                        <href>circle-24</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="45">
+                <IconStyle id="46">
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="47">
+                        <href>circle-24</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="50">
+                <IconStyle id="51">
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="52">
+                        <href>circle-24</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="55">
+                <IconStyle id="56">
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="57">
+                        <href>circle-24</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="60">
+                <IconStyle id="61">
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="62">
+                        <href>circle-24</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="65">
+                <IconStyle id="66">
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="67">
+                        <href>circle-24</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="70">
+                <IconStyle id="71">
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="72">
+                        <href>circle-24</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="75">
+                <IconStyle id="76">
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="77">
+                        <href>circle-24</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="80">
+                <IconStyle id="81">
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="82">
+                        <href>circle-24</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="85">
+                <IconStyle id="86">
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="87">
+                        <href>circle-24</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="90">
+                <IconStyle id="91">
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="92">
+                        <href>circle-24</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="95">
+                <IconStyle id="96">
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="97">
+                        <href>circle-24</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="100">
+                <IconStyle id="101">
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="102">
+                        <href>circle-24</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <name>boiling river</name>
+            <description/>
+            <Placemark id="4">
+                <name>Tms95641712</name>
+                <description>Downhill from giant cavalalesia and a little past second giant cavanalesia. On Inga with 30cm dbh. Air thermometers at 4.5 and 8 meters. </description>
+                <styleUrl>#5</styleUrl>
+                <Point id="3">
+                    <coordinates>-74.72073,-8.81244,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="9">
+                <name>Tms95641713</name>
+                <description>At base of 15 cm dog moraceae. Enter towards river at huge dipteryx. 15 m from river. Air thermometers at 4 and 7 meters
+
+24 is bottom air thermometer 
+
+22 is top air thermometer </description>
+                <styleUrl>#10</styleUrl>
+                <Point id="8">
+                    <coordinates>-74.7224,-8.80817,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="14">
+                <name>Tms95641709</name>
+                <description>Next pouteria 25 cm dog. With air thermometers at 4 and 6 meters . Near large tree with buttresses. Go off trail at big machinga tree with sign
+
+23 is lower air tomst </description>
+                <styleUrl>#15</styleUrl>
+                <Point id="13">
+                    <coordinates>-74.71982971655103,-8.806910417126204,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="19">
+                <name>Tms95641714</name>
+                <description>At top of ridge in isthmus. Near a big leaf tibia with dog of 5 cm. 
+
+With at thermometers at 3 and 6 meters height.
+
+29 is bottom air thermometer 
+
+
+
+32 is top air thermometer </description>
+                <styleUrl>#20</styleUrl>
+                <Point id="18">
+                    <coordinates>-74.72091,-8.80808,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="24">
+                <name>Tms95641711</name>
+                <description>Along loop trail from shinay timpishka. After leaving picnic area. Right before arriving again at river. Behind 30cm dbh tree 3 meters inland from trail. Tree is apeyba. Air thermometers at 2.5 and 5 meters height </description>
+                <styleUrl>#25</styleUrl>
+                <Point id="23">
+                    <coordinates>-74.71949,-8.80873,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="29">
+                <name>TMS94223052 2024</name>
+                <description>On left side of gully. Above bubble pool cliff trail. With hobo 21189297. Near edge above overhanging tree. 
+
+Old gps location is wrong.</description>
+                <styleUrl>#30</styleUrl>
+                <Point id="28">
+                    <coordinates>-74.72892003850832,-8.815320461684378,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="34">
+                <name>TMS 94223064</name>
+                <description>With hobo 21189300. On 25 cm dbh tree on downhill side. Straight in from “landing” on trail</description>
+                <styleUrl>#35</styleUrl>
+                <Point id="33">
+                    <coordinates>-74.72916,-8.8149,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="39">
+                <name>TMS 94223055 2024</name>
+                <description>Very difficult to reach. Cross to shore from island and Bushwack 150 meters. No ceiba. No hobo. 5 meters from water. Can see sulfur plaza from shore. You g ceiba growing at shore. After crossing small gully.</description>
+                <styleUrl>#40</styleUrl>
+                <Point id="38">
+                    <coordinates>-74.72432,-8.81293,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="44">
+                <name>TMS  94223051 2024</name>
+                <description/>
+                <styleUrl>#45</styleUrl>
+                <Point id="43">
+                    <coordinates>-74.72592,-8.81256,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="49">
+                <name>TMS 95641725</name>
+                <description>Very near tambo. At base of clump of trees on tambo side of gully. Downriver of tambo. Upside of tambo trail.</description>
+                <styleUrl>#50</styleUrl>
+                <Point id="48">
+                    <coordinates>-74.72831,-8.81487,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="54">
+                <name>TMS 95641724</name>
+                <description>River side of trail before big tambo. In stilt roots of cecropia on flat floodplain</description>
+                <styleUrl>#55</styleUrl>
+                <Point id="53">
+                    <coordinates>-74.72954,-8.81596,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="59">
+                <name>TMS 95641723</name>
+                <description>Enter fully for TMS94223062 and keep going into forest following River. Pass one gully. Behind pair of trees near big tree with red roots.</description>
+                <styleUrl>#60</styleUrl>
+                <Point id="58">
+                    <coordinates>-74.73122,-8.81589,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="64">
+                <name>TMS94223060 2024</name>
+                <description>Near cannonball tree </description>
+                <styleUrl>#65</styleUrl>
+                <Point id="63">
+                    <coordinates>-74.73246,-8.81609,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="69">
+                <name>TMS 94223061</name>
+                <description/>
+                <styleUrl>#70</styleUrl>
+                <Point id="68">
+                    <coordinates>-74.73297,-8.81636,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="74">
+                <name>TMS 95641722</name>
+                <description>Behind 15cm tree 3 meter above bigger set of trees overhanging the curtain waterfall</description>
+                <styleUrl>#75</styleUrl>
+                <Point id="73">
+                    <coordinates>-74.73532,-8.81535,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="79">
+                <name>TMS 94223057 2024</name>
+                <description/>
+                <styleUrl>#80</styleUrl>
+                <Point id="78">
+                    <coordinates>-74.73431,-8.81632,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="84">
+                <name>TMS94223059</name>
+                <description/>
+                <styleUrl>#85</styleUrl>
+                <Point id="83">
+                    <coordinates>-74.73319,-8.81594,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="89">
+                <name>TMS95641721</name>
+                <description/>
+                <styleUrl>#90</styleUrl>
+                <Point id="88">
+                    <coordinates>-74.73335,-8.81273,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="94">
+                <name>Boiling River botanic garden</name>
+                <description>Fred Rameriz guerra
+979067711</description>
+                <styleUrl>#95</styleUrl>
+                <Point id="93">
+                    <coordinates>-74.73255,-8.81214,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="99">
+                <name>H21189298 2024</name>
+                <description/>
+                <styleUrl>#100</styleUrl>
+                <Point id="98">
+                    <coordinates>-74.73041,-8.81252,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

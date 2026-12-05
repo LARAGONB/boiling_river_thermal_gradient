@@ -1,0 +1,5 @@
+logger_id,sensor_name,start,end,reason
+TMS_22,TMS_T3,2021-01-01,2022-10-15,"~6 °C step drop in daily Tmax mid-Oct 2022, minima unchanged; neighbours show no break; radiative exposure"
+TMS_22,TMS_T2,2021-01-01,2022-10-15,Same period as T3; offset_shift flagged in both air sensors
+TMS_23,all,2022-05-24,2022-10-09,All sensors flat 3 Jul–5 Oct 2022; 47.6 °C spike on 8 Oct at repair; malfunction
+TMS_11,TMS_T2,2021-01-01,2022-10-13,T2 daily range dampened close to soil range until Oct 2022 field visit; sensor buried
