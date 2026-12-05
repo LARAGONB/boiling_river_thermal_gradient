@@ -48,3 +48,9 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
+
+data/processed/tms/tms_clean_f.csv
+data/processed/tms/tms_clean_f.rds
+*.Rhistory
+.RData
+.Rproj.user/
