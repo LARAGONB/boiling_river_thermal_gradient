@@ -1,0 +1,8 @@
+data/
+results/
+.httr-oauth
+*.Rhistory
+.RData
+.Rproj.user/
+.Renviron
+.env
