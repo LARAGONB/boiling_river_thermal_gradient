@@ -11,7 +11,7 @@
 
 ---
 
-This GitHub repository contains the scripts used to process and analyze the Boiling River's thermal gradient using deployed TOMST TMS-4 sensors and satellite imagery. To access the processed data (`data/processed`), please click the request button on this page https://doi.org/ 10.5281/zenodo.24945377
+This GitHub repository contains the scripts used to process and analyze the Boiling River's thermal gradient using deployed TOMST TMS-4 sensors and satellite imagery. To access the processed data (`data/processed`), please click the request button on this page https://doi.org/10.5281/zenodo.24945377
 
 The repository is organized as follows:
 - `scripts/processing`: Scripts needed to create the tables used in the analysis. You can copy these scripts to process your own raw data.
